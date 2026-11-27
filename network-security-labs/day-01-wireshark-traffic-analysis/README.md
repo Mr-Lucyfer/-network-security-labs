@@ -6,11 +6,11 @@ Capture and investigate network traffic to understand DNS,
 TCP connection establishment, and TLS encrypted communication.
 
 ## Lab Environment
-- Operating System: Windows 10/11
+- Operating System: Kali Linux
 - Tool: Wireshark
 - Capture driver: Npcap
 - Network: Personal internet connection
-- Test domain: example.com
+- Test domain: google.com
 
 ## Skills Practiced
 - Live packet capture
